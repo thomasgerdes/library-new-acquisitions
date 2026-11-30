@@ -1,4 +1,4 @@
-/* Library New Acquisitions Newsletter – turns the monthly catalogue export into an
+/* Library New Acquisitions – turns the monthly catalogue export into an
    APA-formatted email newsletter. Everything runs in the browser. */
 "use strict";
 
