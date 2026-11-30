@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library New Acquisitions</title>
+<meta name="author" content="Thomas Gerdes">
+<meta name="description" content="Turns the monthly library acquisitions export into an APA-formatted email newsletter. All data is processed in the browser.">
+<meta name="keywords" content="library, acquisitions, newsletter, APA, K10plus, PICA">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <h1>Library New Acquisitions</h1>
+    <p class="lead">Turn the monthly acquisitions export into an email newsletter with APA-formatted entries.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="step" id="step-load">
+    <h2><span class="num">1</span> Load the export</h2>
+    <div class="period">
+      <label>Month <select id="month"></select></label>
+      <label>Year <select id="year"></select></label>
+    </div>
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".xlsx,.csv">
+      <span class="drop-text"><strong>Choose the Excel export</strong> or drop it here</span>
+      <span class="drop-hint">.xlsx (preferred) or .csv</span>
+    </label>
+    <p id="file-status" class="status" role="status"></p>
+  </section>
+
+  <section class="step" id="step-review" hidden>
+    <h2><span class="num">2</span> Check the data</h2>
+    <p class="hint">Each title is shown as it will appear in the newsletter. Flagged titles need a look: use <em>Edit</em> to correct an entry and <em>Checked</em> once it is fine. Corrections apply to this list only – fix the catalogue record separately.</p>
+    <div class="review-bar">
+      <p id="review-summary"></p>
+      <label><input type="checkbox" id="only-flagged"> Show flagged titles only</label>
+    </div>
+    <div id="review-list"></div>
+  </section>
+
+  <section class="step" id="step-output" hidden>
+    <h2><span class="num">3</span> Copy into the email</h2>
+    <p id="output-warning" class="status warn" hidden></p>
+    <label class="field-label" for="subject">Subject</label>
+    <div class="copy-row">
+      <input type="text" id="subject" readonly>
+      <button type="button" id="copy-subject">Copy subject</button>
+    </div>
+    <div class="copy-row list-row">
+      <span class="field-label">Message</span>
+      <span class="buttons">
+        <button type="button" id="download" class="secondary">Download HTML</button>
+        <button type="button" id="copy-list">Copy list</button>
+      </span>
+    </div>
+    <iframe id="email-frame" title="Email preview"></iframe>
+    <p class="hint">Paste into a new email with Ctrl+V (Cmd+V on a Mac). If your email program asks, keep the source formatting. Send the email as HTML, not plain text.</p>
+  </section>
+
+  <section class="about">
+    <h2>About</h2>
+    <p>This tool formats the monthly list of new acquisitions for an email newsletter. Entries follow APA Style (7th edition) and are sorted by first author or editor; the location and call number follow each entry in grey, and DOIs or online links are shown in blue.</p>
+    <p><strong>Expected input:</strong> the Excel export from the library system with the columns <code>Verfasser_GND</code>, <code>Verfasser_ohne_GND</code>, <code>WeitereVerf_…</code>, <code>SonstPers_…</code>, <code>Titel+Zusatz</code>, <code>Ausgabe</code>, <code>Verlag</code>, <code>Jahr</code>, <code>Standort+Signatur+AUI</code>, <code>DOI</code> and <code>URL</code>.</p>
+    <p><strong>Privacy:</strong> the file is read and processed in your browser only. Nothing is uploaded or stored.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    © 2026 <a href="https://thomasgerdes.de" target="_blank" rel="noopener">Thomas Gerdes</a> ·
+    <a href="https://github.com/thomasgerdes/library-new-acquisitions" target="_blank" rel="noopener">Source on GitHub</a> ·
+    MIT License
+  </div>
+</footer>
+</body>
+</html>

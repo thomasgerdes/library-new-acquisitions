@@ -1,0 +1,12 @@
+# Library exports must never be committed
+*.xlsx
+*.xls
+*.csv
+
+# Generated newsletters
+*.html
+!index.html
+
+# System files
+.DS_Store
+Thumbs.db
