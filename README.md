@@ -1,4 +1,4 @@
-# Library New Acquisitions
+# Library New Acquisitions Newsletter
 
 ## Overview
 

@@ -1,4 +1,4 @@
-/* Library New Acquisitions – turns the monthly catalogue export into an
+/* Library New Acquisitions Newsletter – turns the monthly catalogue export into an
    APA-formatted email newsletter. Everything runs in the browser. */
 "use strict";
 
@@ -390,7 +390,7 @@ function initDropdowns() {
   const now = new Date();
   const month = $("#month"), year = $("#year");
   MONTHS.forEach((m, i) => month.add(new Option(m, m, false, i === now.getMonth())));
-  for (let y = now.getFullYear() - 2; y <= now.getFullYear() + 1; y++) {
+  for (let y = now.getFullYear() - 2; y <= now.getFullYear() + 5; y++) {
     year.add(new Option(String(y), String(y), false, y === now.getFullYear()));
   }
   month.addEventListener("change", updateOutput);
