@@ -117,12 +117,11 @@ button.secondary { background: transparent; color: var(--accent); border-color: 
 
 .about p { margin: 0 0 10px; }
 code { font-family: inherit; font-size: inherit; font-style: italic; overflow-wrap: anywhere; }
-.more.wrap { padding-top: 8px; padding-bottom: 4px; color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
-.more a { color: var(--link); }
-.more .sep { margin: 0 6px; color: var(--line); }
-@media (max-width: 600px) { .more.wrap { display: flex; flex-direction: column; gap: 4px; } .more .sep { display: none; } }
 .site-footer.wrap { color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); padding-top: 8px; padding-bottom: 48px; }
 .site-footer a { color: var(--muted); }
+.site-footer.wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; }
+.site-footer .sep { margin: 0 6px; color: var(--line); }
+.about .source { margin: 0; font-size: .95rem; color: var(--soft); }
 
 @media (max-width: 600px) {
   .entry-head { flex-direction: column; gap: 6px; }
