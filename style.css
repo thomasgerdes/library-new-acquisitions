@@ -124,7 +124,7 @@ button.secondary { background: transparent; color: var(--accent); }
 }
 
 .about p { margin: 0 0 10px; }
-code { font-size: .85em; overflow-wrap: anywhere; }
+code { font-family: inherit; font-size: inherit; font-style: italic; overflow-wrap: anywhere; }
 .site-footer { color: var(--muted); font-size: .9rem; padding: 8px 0 32px; }
 
 @media (max-width: 600px) {
