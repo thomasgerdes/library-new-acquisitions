@@ -125,7 +125,7 @@ code { font-family: inherit; font-size: inherit; font-style: italic; overflow-wr
 .page-nav a { color: var(--muted); }
 .page-nav .sep { margin: 0 6px; color: var(--line); }
 .site-footer a { color: var(--muted); }
-.about .source-link { margin: 0; font-size: var(--fs-small); }
+.about .source-link { margin: 0; }
 
 @media (max-width: 600px) {
   .entry-head { flex-direction: column; gap: 6px; }
