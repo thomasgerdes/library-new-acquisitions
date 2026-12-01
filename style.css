@@ -117,9 +117,10 @@ button.secondary { background: transparent; color: var(--accent); border-color: 
 
 .about p { margin: 0 0 10px; }
 code { font-family: inherit; font-size: inherit; font-style: italic; overflow-wrap: anywhere; }
-.site-footer.wrap { color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); margin-top: 40px; padding-top: 20px; padding-bottom: 48px; background: linear-gradient(var(--line), var(--line)) center top / calc(100% - 2 * clamp(1.5rem, 5vw, 2rem)) 1px no-repeat; }
-.site-footer.wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; }
-.site-footer .sep { margin: 0 6px; color: var(--line); }
+.site-footer.wrap { color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); margin-top: 32px; padding-top: 20px; padding-bottom: 48px; background: linear-gradient(var(--line), var(--line)) center top / calc(100% - 2 * clamp(1.5rem, 5vw, 2rem)) 1px no-repeat; }
+.page-nav.wrap { margin-top: 24px; text-align: right; color: var(--muted); font-size: clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.227), 1rem); }
+.page-nav a { color: var(--muted); }
+.page-nav .sep { margin: 0 6px; color: var(--line); }
 .site-footer a { color: var(--muted); }
 .about .source-link { margin: 0; font-size: .95rem; }
 
